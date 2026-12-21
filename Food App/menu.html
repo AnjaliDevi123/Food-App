@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fffdf0">
+
+    <title>Our Menu | Veeranjaneyulu Reddy Mixture</title>
+
+    <link rel="stylesheet" href="menu.css">
+</head>
+
+<body>
+
+    <header class="menu-header">
+        <a href="index.html" class="logo-link">
+            <img src="assets/logo.jpg" alt="Shop Logo">
+        </a>
+
+        <div class="header-content">
+            <h1>Veeranjaneyulu Reddy Mixture</h1>
+            <p>Fresh • Crispy • Delicious</p>
+        </div>
+
+        <a href="index.html" class="home-link">← Home</a>
+    </header>
+
+    <main class="menu-page">
+
+        <div class="menu-heading">
+            <h2>Explore Our Mixture Varieties</h2>
+            <p>Choose your favourite taste from our special collection.</p>
+            <P><b>Each pack contains 100gms</b></P>
+        </div>
+
+        <div class="cart-button-container">
+            <button id="cartToggle">
+                🛒 My Cart (<span id="cartCount">0</span>)
+            </button>
+        </div>
+
+        <div class="menu-search">
+            <input
+                type="search"
+                id="menuSearch"
+                placeholder="Search your favourite mixture..."
+                aria-label="Search menu"
+            >
+        </div>
+
+        <div class="menu-grid" id="menuContainer"></div>
+
+        <p class="no-results" id="noResults">
+            No mixture varieties found.
+        </p>
+
+        <section class="cart-section" id="cartSection">
+            <h2>🛒 Your Shopping Cart</h2>
+
+            <div id="cartItems">
+                Your cart is empty.
+            </div>
+
+            <div class="cart-total">
+                Total: ₹<span id="cartTotal">0</span>
+            </div>
+
+            <button id="checkoutButton" class="checkout-btn">
+                Proceed to Order on WhatsApp
+            </button>
+        </section>
+
+    </main>
+
+    <footer class="menu-footer">
+        © Veeranjaneyulu Reddy Mixture (Era Bandi)
+    </footer>
+
+    <script src="js/menu.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,342 @@
+:root {
+  --lime: #32CD32;
+  --yellow: #FFD60A;
+  --red: #E63946;
+  --cyan: #00BCD4;
+  --bg: #f4fff0;
+  --surface: #ffffff;
+  --pale-cyan: #d9faff;
+  --text: #12261a;
+  --border: #c8efc0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+  border: 6px solid var(--lime);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 92%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+h1, h2, h3, .brand {
+  font-family: Georgia, serif;
+}
+
+/* HEADER & NAVIGATION TABS */
+header {
+  background: var(--surface);
+  border-bottom: 4px solid var(--yellow);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 74px;
+  gap: 1rem;
+}
+
+.brand {
+  font-weight: 800;
+  color: var(--red);
+  text-decoration: none;
+  font-size: 1.25rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  transition: 0.2s;
+}
+
+.nav-links a:hover {
+  background: var(--yellow);
+}
+
+.nav-links a.active {
+  background: var(--red);
+  color: #ffffff;
+}
+
+/* VIDEOS SECTION */
+#videos {
+  background: var(--bg);
+  padding: 2.5rem 0 4.5rem;
+  flex: 1;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  color: var(--red);
+  margin-bottom: 0.4rem;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #2d4a36;
+  margin-bottom: 0.5rem;
+  font-size: 0.98rem;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 5px;
+  background: var(--yellow);
+  border-radius: 4px;
+  margin: 0.6rem auto 1.6rem;
+}
+
+/* 2-COLUMN BOX CAROUSEL (Reduced by 30%) */
+.carousel-box {
+  width: 70%;
+  max-width: 784px;
+  margin: 0 auto 2rem;
+  background: var(--surface);
+  border: 3px solid var(--cyan);
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 188, 212, 0.22);
+  padding: 1.2rem;
+  overflow: hidden;
+}
+
+.scroll-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.scroll-track::-webkit-scrollbar {
+  display: none;
+}
+
+/* Each slide displays 2 columns */
+.slide {
+  min-width: 100%;
+  scroll-snap-align: start;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.2rem;
+}
+
+.vid-card {
+  display: flex;
+  flex-direction: column;
+  background: #f9fff8;
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.vid-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+  border-color: var(--lime);
+}
+
+.thumb-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 8;
+  background: #14281d;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.thumb-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.vid-card:hover .thumb-box img {
+  transform: scale(1.04);
+}
+
+/* Facebook banner card styling */
+.fb-banner {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #1877F2, #0d47a1);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem;
+  text-align: center;
+}
+
+.fb-badge {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  margin-bottom: 0.4rem;
+  text-transform: uppercase;
+}
+
+.fb-banner strong {
+  font-family: Georgia, serif;
+  font-size: 0.88rem;
+  line-height: 1.25;
+}
+
+.play-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--red);
+  color: #ffffff;
+  width: 40px;
+  height: 27px;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35);
+}
+
+.fb-card .play-icon {
+  background: #1877F2;
+  border: 2px solid #ffffff;
+}
+
+.vid-info {
+  padding: 0.8rem 0.95rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+}
+
+.platform-tag {
+  display: inline-block;
+  font-size: 0.58rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 0.14rem 0.45rem;
+  border-radius: 4px;
+  margin-bottom: 0.35rem;
+  width: fit-content;
+}
+
+.tag-fb {
+  background: #e7f3ff;
+  color: #1877F2;
+}
+
+.tag-yt {
+  background: #ffeaea;
+  color: #E63946;
+}
+
+.vid-info h3 {
+  font-size: 0.82rem;
+  color: var(--text);
+  margin-bottom: 0.45rem;
+  line-height: 1.3;
+}
+
+.vid-cta {
+  color: var(--red);
+  font-weight: 700;
+  font-size: 0.72rem;
+}
+
+/* BOTTOM DOTS PAGINATION */
+.dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.55rem;
+  margin-top: 1.2rem;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 2px solid var(--red);
+  background: #ffffff;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.dot:hover {
+  background: var(--yellow);
+}
+
+.dot.active {
+  background: var(--red);
+  width: 24px;
+  border-radius: 999px;
+}
+
+footer {
+  background: #12261a;
+  color: #e2f5e9;
+  text-align: center;
+  padding: 1.5rem 0;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .carousel-box {
+    width: 95%;
+  }
+  .slide {
+    grid-template-columns: 1fr;
+  }
+  nav {
+    flex-direction: column;
+    padding: 0.75rem 0;
+  }
+}

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fffdf0">
+<title>Login | Veeranjaneyulu Reddy Mixture</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="about-header">
+    <a href="index.html" class="logo-link">
+        <img src="assets/logo.jpg"
+             alt="Veeranjaneyulu Reddy Mixture Logo"
+             onerror="this.style.display='none'">
+    </a>
+
+    <div class="header-content">
+        <h1>Veeranjaneyulu Reddy Mixture</h1>
+        <p>Authentic Nellore Taste • Freshness in Every Bite</p>
+    </div>
+
+    <nav class="header-nav">
+        <a href="index.html" class="nav-btn">Home</a>
+        <a href="menu.html" class="nav-btn menu-btn">Menu</a>
+    </nav>
+</header>
+
+<main>
+<div class="container">
+
+  <!-- Login form -->
+  <form class="card" id="loginForm" autocomplete="on">
+    <h1>LOGIN</h1>
+
+    <label for="username">Username</label>
+    <div class="field">
+      <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+      <input type="text" id="username" name="username" placeholder="Username" required>
+    </div>
+
+    <label for="password">Password</label>
+    <div class="field">
+      <svg class="icon" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+      <input type="password" id="password" name="password" placeholder="Enter password" required>
+    </div>
+    <a href="#" class="forgot">Forgot password?</a>
+
+    <button type="submit" class="btn-login">LOGIN</button>
+
+    <div class="divider">or login with</div>
+
+    <button type="button" class="btn-social">
+      <svg viewBox="0 0 48 48">
+        <path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/>
+        <path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.6 5.9c4.4-4.1 7-10.1 7-17.6z"/>
+        <path fill="#FBBC05" d="M10.5 28.7c-.5-1.4-.8-3-.8-4.7s.3-3.2.8-4.7l-7.9-6.1C.9 16.5 0 20.1 0 24s.9 7.5 2.6 10.8l7.9-6.1z"/>
+        <path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.6-5.9c-2.1 1.4-4.9 2.3-8.3 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.1C6.5 42.6 14.6 48 24 48z"/>
+      </svg>
+      Login with Google
+    </button>
+
+    <button type="button" class="btn-social">
+      <svg viewBox="0 0 24 24">
+        <rect width="24" height="24" rx="5" fill="#1877F2"/>
+        <path fill="#fff" d="M16.6 24v-8.8h2.9l.5-3.5h-3.4V9.5c0-1 .3-1.7 1.7-1.7H20V4.7c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5v2.6H10v3.5h3v8.8h3.6z"/>
+      </svg>
+      Login with Facebook
+    </button>
+
+    <p class="signup">New here? <a href="#">Create an account</a></p>
+  </form>
+
+  <!-- Illustration -->
+  <div class="art">
+    <h2>What are you<br>looking for today?</h2>
+    <img class="scene-img" src="assets/chef.jpeg" alt="Two chefs cooking with food floating around them">
+  </div>
+
+</div>
+</main>
+
+<!-- Footer -->
+<footer class="about-footer">
+    <p>
+        © 2026 Veeranjaneyulu Reddy Mixture •
+        Freshly Made Daily with Quality & Care
+    </p>
+</footer>
+
+<script>
+  document.getElementById('loginForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    const username = document.getElementById('username').value.trim();
+    const password = document.getElementById('password').value;
+    // TODO: send to your backend here
+    console.log('Login attempt:', { username, passwordLength: password.length });
+    alert('Form submitted (connect this to your backend).');
+  });
+</script>
+
+</body>
+</html>
